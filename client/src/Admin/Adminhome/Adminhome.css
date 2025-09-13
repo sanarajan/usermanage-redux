@@ -1,0 +1,140 @@
+/* Edit and Delete Icon Styles */
+.edit-icon,
+.delete-icon {
+  font-size: 18px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+/* Edit Icon Hover */
+.edit-icon {
+  color: #4caf50; /* Green for edit */
+}
+
+.edit-icon:hover {
+  color: #45a049;
+}
+
+/* Delete Icon Hover */
+.delete-icon {
+  color: #f44336; /* Red for delete */
+}
+
+.delete-icon:hover {
+  color: #da190b;
+}
+/* modal */
+.custom-modal .modal-content {
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.custom-modal .modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.custom-modal .modal-title {
+  font-size: 1.5rem;
+}
+
+.custom-modal .form-label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #495057;
+}
+
+.custom-modal .form-control {
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #ced4da;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.custom-modal .form-control:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.5);
+}
+
+.custom-modal .modal-footer .btn {
+  border-radius: 8px;
+  padding: 8px 20px;
+}
+
+.custom-modal .btn-rounded {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.custom-modal .btn-primary {
+  background-color: #007bff;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.custom-modal .btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.custom-modal .btn-secondary {
+  background-color: #6c757d;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.custom-modal .btn-secondary:hover {
+  background-color: #5a6268;
+}
+.search-container {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 8px;
+  font-size: 16px;
+  width: 200px;
+  border: 1px solid #f7ecec;
+  border-radius: 4px;
+}
+.search-input:focus{
+  outline:none;
+  border: 1px solid #ccc0a4;
+}
+.user-table-section {
+  position: relative;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.search-container {
+  flex-grow: 1;
+}
+
+.create-button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.create-button i {
+  margin-right: 5px;
+}
+
+.create-button:hover {
+  background-color: #0056b3;
+}
+
